@@ -19,3 +19,4 @@ Workable web app that displays poll questions and can respond to the participati
 2. The application displays the total number of "votes" for each choice in a poll. The outcomes are persistent across restarts.
 
 ## Tasks
+All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/Savetang19/projects/2/views/2).
