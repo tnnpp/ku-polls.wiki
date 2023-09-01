@@ -3,6 +3,6 @@ project documentation for KU Polls web application project.
 - [Vision Statement](https://github.com/tnnpp/ku-polls/wiki/Vision-Statement)
 - [Requirements]()
 - [Development Plan](https://github.com/tnnpp/ku-polls/wiki/Development-Plan)
-- [Iteration 1 Plan]()
+- [Iteration 1 Plan](https://github.com/tnnpp/ku-polls/wiki/Iteration-1-Plan)
 - [Iteration 2 Plan]()
 - [Project Board]()
