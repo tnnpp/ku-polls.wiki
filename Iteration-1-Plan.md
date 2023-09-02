@@ -6,7 +6,7 @@ Workable web app that displays poll questions and can respond to the participati
 - retained result even application is closed.
 
 ## Features
-1. Display a list of all poll questions by display the most recent first.
+1. Display a list of recent poll questions by display the most recent first.
 2. Each poll question is linked to a page that displays poll question choice for vote.
 3. Visitor can choose a poll question and vote on it. His/her vote is counted toward the total.
 4. Visitor can see the total votes for each choice on a poll question after voting.
