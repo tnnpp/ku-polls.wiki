@@ -9,7 +9,7 @@ Workable web app that displays poll questions and can respond to the participati
 
 ## Milestone
 1. After end date can't vote anymore.
-2. improved detail ad results page.
+2. improved detail add results page.
 3. Unittest automatic in Github.
 
 ## Task
