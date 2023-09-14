@@ -13,4 +13,4 @@ Workable web app that displays poll questions and can respond to the participati
 3. Unittest automatic in Github.
 
 ## Task
-All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/tnnpp/projects/3).
+All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/tnnpp/projects/3/views/3).
