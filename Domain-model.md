@@ -1,4 +1,5 @@
 <img width="360" alt="image" src="https://github.com/tnnpp/ku-polls/assets/113491011/3f75ff12-df3f-48c4-878d-f858bdff6632">
+
 - User represent the voter
 - Vote represent the vote that user have voted can have only one per question.
 - Choice represent choice of each question and count votes in this object.
