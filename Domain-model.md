@@ -4,5 +4,5 @@
 - Vote represent the vote that user have voted can have only one per question.
 - Choice represent choice of each question and count votes in this object.
 - Question represent poll's question 
-##
+#
 Storing vote history in form of Vote object then count the Vote object in Choice object so from this logic we can limit vote that one user can vote to only one.
